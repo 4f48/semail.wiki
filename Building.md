@@ -29,7 +29,9 @@ cargo build --release
 
 This might take a while, so you might as well have a cup of tea now :tea:
 
-## Building the SE-Mail server from source
+## Building the SE-Mail client from source
+> [!WARNING]
+> This part of the page is outdated, because I rewrote the front-end twice since I wrote this.
 
 ### 1. Install Rust
 > You can skip this if you already have it.  
